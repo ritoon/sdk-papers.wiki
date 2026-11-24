@@ -39,7 +39,7 @@ Pour un clone superficiel, récupérer d’abord l’historique avec `git fetch 
 
 ## Suivi
 
-Les PR #4 et #5 ont été fusionnées après réussite de leurs contrôles CI.
+Les PR #4 et #5 ont été fusionnées après réussite de leurs contrôles CI ; les issues #2 et #3 sont closes.
 
 - [Issue #2](https://github.com/ritoon/sdk-papers/issues/2) — [PR #4](https://github.com/ritoon/sdk-papers/pull/4) : contrat de confidentialité de `WithDoer`.
 - [Issue #3](https://github.com/ritoon/sdk-papers/issues/3) — [PR #5](https://github.com/ritoon/sdk-papers/pull/5) : prévention des commits de secrets.
